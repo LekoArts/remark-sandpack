@@ -51,7 +51,7 @@
 	"devDependencies": {
 		"@antfu/eslint-config": "^9.5.1",
 		"@arethetypeswrong/cli": "^0.18.5",
-		"@changesets/changelog-github": "^1.0.1",
+		"@changesets/changelog-github": "^2.0.0",
 		"@changesets/cli": "^3.0.3",
 		"@types/mdast": "^4.0.4",
 		"@types/node": "^26.6.11",
